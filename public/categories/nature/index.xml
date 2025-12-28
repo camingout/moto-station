@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Nature on Мото Станція - міні-сто для мотоциклів та веосипедів</title>
+    <link>//localhost:1313/categories/nature/</link>
+    <description>Recent content in Nature on Мото Станція - міні-сто для мотоциклів та веосипедів</description>
+    <generator>Hugo</generator>
+    <language>uk-ua</language>
+    <lastBuildDate>Fri, 01 Oct 2021 00:00:00 +0000</lastBuildDate>
+    <atom:link href="//localhost:1313/categories/nature/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Обслуговування ланцюга мотоцикла: Чищення та змащування у Києві</title>
+      <link>//localhost:1313/blog/moto-link-clean/</link>
+      <pubDate>Fri, 01 Oct 2021 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/blog/moto-link-clean/</guid>
+      <description>&lt;p&gt;&lt;strong&gt;Ланцюг — це «м&amp;rsquo;язи» вашого мотоцикла.&lt;/strong&gt; Брудний, сухий або перетягнутий ланцюг не лише прискорює знос зірок, а й забирає потужність двигуна та може стати причиною серйозної поломки в дорозі.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
